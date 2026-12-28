@@ -1,0 +1,114 @@
+{
+  "station": "PP7GB",
+  "published_at": "2026-12-28T21:38:35.814690+00:00",
+  "online": true,
+  "rows": [
+    {
+      "call": "KE7UYB",
+      "time": "18:38:13 Dec 28th",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Estados Unidos",
+      "flag": "us",
+      "duration": "12.4",
+      "ber": "0.2%",
+      "loss": "0%"
+    },
+    {
+      "call": "PD0RLS",
+      "time": "18:37:15 Dec 28th",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Países Baixos",
+      "flag": "nl",
+      "duration": "0.5",
+      "ber": "0.0%",
+      "loss": "0%"
+    },
+    {
+      "call": "OZ7JET",
+      "time": "18:36:56 Dec 28th",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Dinamarca",
+      "flag": "dk",
+      "duration": "1.6",
+      "ber": "0.0%",
+      "loss": "0%"
+    },
+    {
+      "call": "K1GMM",
+      "time": "18:36:52 Dec 28th",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Estados Unidos",
+      "flag": "us",
+      "duration": "0.5",
+      "ber": "0.0%",
+      "loss": "0%"
+    },
+    {
+      "call": "KP4ZA",
+      "time": "18:36:51 Dec 28th",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Porto Rico",
+      "flag": "pr",
+      "duration": "0.5",
+      "ber": "0.0%",
+      "loss": "0%"
+    },
+    {
+      "call": "W4QLC",
+      "time": "18:35:23 Dec 28th",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Estados Unidos",
+      "flag": "us",
+      "duration": "0.4",
+      "ber": "0.0%",
+      "loss": "0%"
+    },
+    {
+      "call": "HP8DPD",
+      "time": "18:35:06 Dec 28th",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Panamá",
+      "flag": "pa",
+      "duration": "0.3",
+      "ber": "0.0%",
+      "loss": "0%"
+    },
+    {
+      "call": "KK6X",
+      "time": "18:35:04 Dec 28th",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Estados Unidos",
+      "flag": "us",
+      "duration": "20.5",
+      "ber": "0.0%",
+      "loss": "0%"
+    }
+  ],
+  "allowed_tgs": [
+    "91"
+  ]
+}
