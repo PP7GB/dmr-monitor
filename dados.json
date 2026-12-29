@@ -1,18 +1,57 @@
 {
   "station": "PP7GB",
-  "published_at": "2026-12-29T14:46:51.584439+00:00",
+  "published_at": "2026-12-29T14:57:01.128721+00:00",
   "online": true,
   "rows": [
     {
       "call": "IS0YPS",
-      "time": "11:45:32 Dec 29th",
+      "time": "11:56:54 Dec 29th",
       "target": "TG 91",
       "tg_name": "Worldwide",
       "source": "Net",
       "slot": "TS2",
       "country": "Itália",
       "flag": "it",
-      "duration": "58.0",
+      "duration": "56.3",
+      "ber": "0.0%",
+      "loss": "0%"
+    },
+    {
+      "call": "SA6MEA",
+      "time": "11:55:54 Dec 29th",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Suécia",
+      "flag": "se",
+      "duration": "1.2",
+      "ber": "0.0%",
+      "loss": "0%"
+    },
+    {
+      "call": "KC3TRJ",
+      "time": "11:55:51 Dec 29th",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Estados Unidos",
+      "flag": "us",
+      "duration": "84.8",
+      "ber": "0.0%",
+      "loss": "0%"
+    },
+    {
+      "call": "KO6QGE",
+      "time": "11:47:57 Dec 29th",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Estados Unidos",
+      "flag": "us",
+      "duration": "0.4",
       "ber": "0.0%",
       "loss": "0%"
     },
@@ -43,19 +82,6 @@
       "loss": "0%"
     },
     {
-      "call": "KO6QGE",
-      "time": "11:39:21 Dec 29th",
-      "target": "TG 91",
-      "tg_name": "Worldwide",
-      "source": "Net",
-      "slot": "TS2",
-      "country": "Estados Unidos",
-      "flag": "us",
-      "duration": "0.4",
-      "ber": "0.0%",
-      "loss": "0%"
-    },
-    {
       "call": "DW9HWK",
       "time": "11:38:48 Dec 29th",
       "target": "TG 91",
@@ -78,32 +104,6 @@
       "country": "Alemanha",
       "flag": "de",
       "duration": "0.8",
-      "ber": "0.0%",
-      "loss": "0%"
-    },
-    {
-      "call": "N1AJB",
-      "time": "11:36:00 Dec 29th",
-      "target": "TG 91",
-      "tg_name": "Worldwide",
-      "source": "Net",
-      "slot": "TS2",
-      "country": "Estados Unidos",
-      "flag": "us",
-      "duration": "0.5",
-      "ber": "0.0%",
-      "loss": "0%"
-    },
-    {
-      "call": "KM6MTV",
-      "time": "11:35:10 Dec 29th",
-      "target": "TG 91",
-      "tg_name": "Worldwide",
-      "source": "Net",
-      "slot": "TS2",
-      "country": "Estados Unidos",
-      "flag": "us",
-      "duration": "17.3",
       "ber": "0.0%",
       "loss": "0%"
     }
