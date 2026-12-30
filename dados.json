@@ -1,18 +1,57 @@
 {
   "station": "PP7GB",
-  "published_at": "2026-12-30T11:25:03.809475+00:00",
+  "published_at": "2026-12-30T11:35:15.613202+00:00",
   "online": true,
   "rows": [
     {
-      "call": "5B4AQA",
-      "time": "08:24:59 Dec 30th",
+      "call": "SV1TSV",
+      "time": "08:34:57 Dec 30th",
       "target": "TG 91",
       "tg_name": "Worldwide",
       "source": "Net",
       "slot": "TS2",
-      "country": "Chipre",
-      "flag": "cy",
-      "duration": "14.9",
+      "country": "Grécia",
+      "flag": "gr",
+      "duration": "37.2",
+      "ber": "0.0%",
+      "loss": "0%"
+    },
+    {
+      "call": "EA4ETX",
+      "time": "08:33:28 Dec 30th",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Espanha",
+      "flag": "es",
+      "duration": "3.4",
+      "ber": "0.0%",
+      "loss": "0%"
+    },
+    {
+      "call": "YG3ACN",
+      "time": "08:30:23 Dec 30th",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Indonésia",
+      "flag": "id",
+      "duration": "65.6",
+      "ber": "0.1%",
+      "loss": "0%"
+    },
+    {
+      "call": "JA1VDJ",
+      "time": "08:26:40 Dec 30th",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Japão",
+      "flag": "jp",
+      "duration": "9.6",
       "ber": "0.0%",
       "loss": "0%"
     },
@@ -43,19 +82,6 @@
       "loss": "69%"
     },
     {
-      "call": "YG3ACN",
-      "time": "08:24:19 Dec 30th",
-      "target": "TG 91",
-      "tg_name": "Worldwide",
-      "source": "Net",
-      "slot": "TS2",
-      "country": "Indonésia",
-      "flag": "id",
-      "duration": "8.4",
-      "ber": "0.0%",
-      "loss": "0%"
-    },
-    {
       "call": "KF0REN",
       "time": "08:23:55 Dec 30th",
       "target": "TG 91",
@@ -78,32 +104,6 @@
       "country": "Indonésia",
       "flag": "id",
       "duration": "58.6",
-      "ber": "0.0%",
-      "loss": "0%"
-    },
-    {
-      "call": "VU2ICC",
-      "time": "08:21:38 Dec 30th",
-      "target": "TG 91",
-      "tg_name": "Worldwide",
-      "source": "Net",
-      "slot": "TS2",
-      "country": "Índia",
-      "flag": "in",
-      "duration": "36.7",
-      "ber": "0.0%",
-      "loss": "0%"
-    },
-    {
-      "call": "EA4FUJ",
-      "time": "08:19:38 Dec 30th",
-      "target": "TG 91",
-      "tg_name": "Worldwide",
-      "source": "Net",
-      "slot": "TS2",
-      "country": "Espanha",
-      "flag": "es",
-      "duration": "0.5",
       "ber": "0.0%",
       "loss": "0%"
     }
