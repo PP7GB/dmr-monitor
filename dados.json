@@ -1,20 +1,59 @@
 {
   "station": "PP7GB",
-  "published_at": "2027-01-01T11:52:48.158459+00:00",
+  "published_at": "2027-01-01T12:02:58.713624+00:00",
   "online": true,
   "rows": [
     {
+      "call": "JH8AXW",
+      "time": "09:02:42 Jan 1st",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Japão",
+      "flag": "jp",
+      "duration": "49.2",
+      "ber": "0.0%",
+      "loss": "0%"
+    },
+    {
+      "call": "KB1RBI",
+      "time": "09:00:36 Jan 1st",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Estados Unidos",
+      "flag": "us",
+      "duration": "2.5",
+      "ber": "0.0%",
+      "loss": "0%"
+    },
+    {
+      "call": "ON8KEV",
+      "time": "09:00:18 Jan 1st",
+      "target": "TG 91",
+      "tg_name": "Worldwide",
+      "source": "Net",
+      "slot": "TS2",
+      "country": "Bélgica",
+      "flag": "be",
+      "duration": "16.1",
+      "ber": "0.0%",
+      "loss": "0%"
+    },
+    {
       "call": "VU2ICC",
-      "time": "08:52:27 Jan 1st",
+      "time": "08:55:39 Jan 1st",
       "target": "TG 91",
       "tg_name": "Worldwide",
       "source": "Net",
       "slot": "TS2",
       "country": "Índia",
       "flag": "in",
-      "duration": "28.0",
+      "duration": "41.3",
       "ber": "0.0%",
-      "loss": "1%"
+      "loss": "0%"
     },
     {
       "call": "VA7UW",
@@ -65,45 +104,6 @@
       "country": "Espanha",
       "flag": "es",
       "duration": "6.8",
-      "ber": "0.0%",
-      "loss": "0%"
-    },
-    {
-      "call": "KO6LOD",
-      "time": "08:44:11 Jan 1st",
-      "target": "TG 91",
-      "tg_name": "Worldwide",
-      "source": "Net",
-      "slot": "TS2",
-      "country": "Estados Unidos",
-      "flag": "us",
-      "duration": "1.0",
-      "ber": "0.0%",
-      "loss": "0%"
-    },
-    {
-      "call": "IZ8OEU",
-      "time": "08:42:55 Jan 1st",
-      "target": "TG 91",
-      "tg_name": "Worldwide",
-      "source": "Net",
-      "slot": "TS2",
-      "country": "Itália",
-      "flag": "it",
-      "duration": "2.3",
-      "ber": "0.0%",
-      "loss": "0%"
-    },
-    {
-      "call": "GM4WCE",
-      "time": "08:42:47 Jan 1st",
-      "target": "TG 91",
-      "tg_name": "Worldwide",
-      "source": "Net",
-      "slot": "TS2",
-      "country": "Escócia",
-      "flag": "gb-sct",
-      "duration": "1.9",
       "ber": "0.0%",
       "loss": "0%"
     }
